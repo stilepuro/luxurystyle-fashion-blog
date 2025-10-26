@@ -1,0 +1,548 @@
+[
+  {
+    "query": "Fashion accessories and jewelry for shopping section",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/41yh75L93kL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 24419,
+      "width": 754,
+      "height": 1000,
+      "total_pixels": 754000,
+      "basic_score": 0.8895494642249213,
+      "file_name": "luxury_gold_black_flower_necklace_jewelry_accessory.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is highly relevant to the search query, clearly depicting a luxury-style necklace that serves as a fashion accessory and jewelry. It boasts excellent clarity, sharpness, and a professional presentation against a clean white background, ideal for a shopping section. No watermarks are present.",
+      "file_name": "luxury_gold_black_flower_necklace_jewelry_accessory.jpg",
+      "caption": "A close-up studio shot of a luxurious gold-tone chain necklace adorned with several elegant black, four-petal clover-shaped charms, presented against a pristine white background. This exquisite piece of jewelry serves as a sophisticated fashion accessory.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fashion accessories and jewelry for shopping section",
+    "image_info": {
+      "url": "https://files.jewelfeed.com/catalog/items/318b6f5e-34c5-43dd-89a2-44a81893c920.jpg.800x800_q85_background.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 75792,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.886431248392913,
+      "file_name": "luxury_sapphire_diamond_drop_earrings.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 85.0,
+      "overall_score": 95.0,
+      "explanation": "The image is highly relevant to 'fashion accessories' and 'luxury jewelry', showcasing a pair of exquisite sapphire and diamond earrings suitable for a shopping section. Clarity is excellent, with sharp details of the gemstones and metal. A brand engraving '14K MARS' is visible on the earring hooks, which is part of the product but slightly lowers the 'watermark' score if a completely unbranded image were preferred. Overall, it's a professional and high-quality product shot.",
+      "file_name": "luxury_sapphire_diamond_drop_earrings.jpg",
+      "caption": "A stunning pair of white gold drop earrings, featuring pear-shaped sapphire centers surrounded by a halo of brilliant-cut diamonds, further encircled by a cluster of smaller blue sapphires. The earrings are suspended from diamond-encrusted hoop closures, presenting a luxurious and elegant fashion accessory.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fashion accessories and jewelry for shopping section",
+    "image_info": {
+      "url": "https://www.customfashionjewels.com/wp-content/uploads/2024/04/image_0.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 786733,
+      "width": 1000,
+      "height": 667,
+      "total_pixels": 667000,
+      "basic_score": 0.9390069856876702,
+      "file_name": "luxury_gold_fashion_jewelry_accessories_box.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is highly relevant to 'fashion accessories' and 'luxury jewelry', showcasing a variety of elegant gold-toned items in a sophisticated setting. Clarity is excellent, with sharp details and good lighting. There are no watermarks. The overall composition is professional and visually appealing, making it ideal for a shopping section.",
+      "file_name": "luxury_gold_fashion_jewelry_accessories_box.jpg",
+      "caption": "A flat lay close-up of an open, light pink velvet-lined jewelry box, meticulously organized with a collection of stylish gold-toned fashion accessories. The assortment includes a layered necklace with delicate star and square charms, textured hoop earrings, drop earrings with natural stone accents, sleek rings, a trendy paperclip-chain bracelet, and a pearl-embellished hair claw clip. Delicate white baby's breath flowers are artfully arranged around the box, adding a touch of elegance and luxury.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fashion accessories and jewelry for shopping section",
+    "image_info": {
+      "url": "https://ae01.alicdn.com/kf/Se515ca0a70c646148df98fd1109fc74eu.jpg",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 168736,
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "basic_score": 0.8945960595711367,
+      "file_name": "luxury_rhinestone_jewelry_set_necklace_earrings_bracelet.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, featuring a complete set of sparkling luxury jewelry. It exhibits excellent clarity, professional lighting, and a clean, appealing composition without any watermarks, making it ideal for a shopping section.",
+      "file_name": "luxury_rhinestone_jewelry_set_necklace_earrings_bracelet.jpg",
+      "caption": "A dazzling set of luxury rhinestone jewelry, including a double-strand choker necklace, round stud earrings, and a matching multi-row bracelet, elegantly showcased on a model. The model wears a black top, and the jewelry's brilliant sparkle is highlighted by professional lighting. The model's hand features silver-grey nail polish with a decorative butterfly on one finger.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Beautiful beauty content image for the blog",
+    "image_info": {
+      "url": "https://i.pinimg.com/564x/da/e6/51/dae6511b678b08957b4f94ca98e9b15c.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 40678,
+      "width": 480,
+      "height": 720,
+      "total_pixels": 345600,
+      "basic_score": 0.8029140209318272,
+      "file_name": "elegant_woman_beauty_makeup_portrait.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 100.0,
+      "watermark_score": 100.0,
+      "overall_score": 100.0,
+      "explanation": "This image is perfectly relevant to the search query and prompt, featuring an elegant woman with beautiful and detailed makeup. The clarity is excellent, with sharp focus on all features, and there are no visible watermarks. The composition, lighting, and overall aesthetic are of very high professional quality, making it ideal for beauty content.",
+      "file_name": "elegant_woman_beauty_makeup_portrait.jpg",
+      "caption": "A stunning close-up portrait of an elegant Black woman showcasing flawless, natural-toned makeup. Her eyes are gently closed, featuring shimmering brown eyeshadow, defined eyeliner, and long, voluminous lashes. Her lips are adorned with a glossy nude-brown lipstick, complementing her warm skin tone. Her sleek, straight dark hair frames her face against a soft, light background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Beautiful beauty content image for the blog",
+    "image_info": {
+      "url": "https://i.pinimg.com/736x/5b/6c/97/5b6c9799fdcbbc191720834d5b28a91e.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 102612,
+      "width": 736,
+      "height": 1104,
+      "total_pixels": 812544,
+      "basic_score": 0.8997722806886324,
+      "file_name": "elegant_woman_beauty_makeup_portrait.jpg_8d"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 97.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image perfectly matches the search query 'beauty makeup elegant woman' and the prompt 'Beautiful beauty content image for the blog'. It features a stunning woman with impeccably applied makeup, conveying elegance. The image is exceptionally clear, well-lit, and professionally composed, with no watermarks. It is ideal for beauty content.",
+      "file_name": "elegant_woman_beauty_makeup_portrait.jpg",
+      "caption": "A beautiful and elegant woman showcasing a professional beauty makeup look, featuring warm-toned eyeshadows with glitter accents, winged eyeliner, full lashes, perfectly sculpted brows, peachy-pink blush, and a matte nude-pink lipstick. Her dark hair is styled in soft waves, and she wears a delicate gold necklace with a clover charm and a diamond ring. Her hand is gracefully placed under her chin, adding to the sophisticated pose.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Beautiful beauty content image for the blog",
+    "image_info": {
+      "url": "http://faviana.com/cdn/shop/articles/9f1a216b3d737e162cbe117a07c8be91.jpg?v=1639667164",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 53738,
+      "width": 564,
+      "height": 564,
+      "total_pixels": 318096,
+      "basic_score": 0.796043829227708,
+      "file_name": "elegant_beauty_makeup_portrait_red_lips.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches the search query 'beauty makeup elegant woman' and the prompt 'Beautiful beauty content image for the blog'. It features a woman with impeccably applied, elegant makeup (red lips, winged eyeliner, defined brows). The clarity is excellent, with sharp details, and there are no visible watermarks. The composition is a flattering close-up, ideal for beauty content.",
+      "file_name": "elegant_beauty_makeup_portrait_red_lips.jpg",
+      "caption": "A stunning close-up portrait of an elegant woman showcasing flawless and dramatic beauty makeup. She features striking winged black eyeliner, perfectly defined eyebrows, shimmering neutral eyeshadow, and bold matte red lipstick. Her dark, wavy hair frames her face, highlighting her sophisticated and alluring gaze.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Lifestyle fashion content for blog section",
+    "image_info": {
+      "url": "https://assets.vogue.com/photos/61dc3a006c258f8b6e7169fd/master/w_2560%2Cc_limit/VO0222_street-style.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 410932,
+      "width": 1600,
+      "height": 1024,
+      "total_pixels": 1638400,
+      "basic_score": 0.8654711461874247,
+      "file_name": "diverse_modern_street_style_fashion_collage_lifestyle.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is perfectly relevant to 'lifestyle fashion street style modern', featuring a diverse collection of individuals in contemporary, unique street style outfits. It's high in clarity with no watermarks, making it excellent content for a fashion blog.",
+      "file_name": "diverse_modern_street_style_fashion_collage_lifestyle.jpg",
+      "caption": "A dynamic collage showcasing a diverse group of individuals expressing their unique and modern street style fashion. Each person is dressed in distinctive outfits, featuring vibrant colors, bold patterns, and contemporary silhouettes, embodying current lifestyle fashion trends perfect for a blog section.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Lifestyle fashion content for blog section",
+    "image_info": {
+      "url": "https://images.squarespace-cdn.com/content/v1/607cc34ebab4b20ba47a3b97/583ca731-fe64-4e5d-8489-45dacb039d90/urban-street-style-inspiration-the-ultimate-guide-to-effortless-fashion.png",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 309554,
+      "width": 564,
+      "height": 846,
+      "total_pixels": 477144,
+      "basic_score": 0.8774237186480042,
+      "file_name": "modern_street_style_fashion_women_urban_lifestyle.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "This image is highly relevant to the search query 'lifestyle fashion street style modern' and the prompt 'Lifestyle fashion content for blog section'. It perfectly captures two women in contemporary, stylish street fashion within an urban setting. The clarity is excellent, details are sharp, and there are no watermarks. The composition is strong, showcasing diverse and modern outfits, making it ideal for a fashion blog.",
+      "file_name": "modern_street_style_fashion_women_urban_lifestyle.jpg",
+      "caption": "Two stylish women showcase modern street style fashion on an urban sidewalk. The woman on the left wears a black turtleneck midi dress with a lime green shoulder bag and chunky black shoes, while the woman on the right sports a long brown leather coat over a checkered shirt, cream joggers, and colorful sneakers, carrying a miniature Louis Vuitton bag. The image captures a vibrant lifestyle fashion scene perfect for a contemporary blog.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Lifestyle fashion content for blog section",
+    "image_info": {
+      "url": "https://images.squarespace-cdn.com/content/v1/607cc34ebab4b20ba47a3b97/4ee455f4-2264-4ce8-b53f-4b9036d8c221/street-style-inspiration-the-ultimate-guide-to-fashion-effortless-urban.png",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 311340,
+      "width": 564,
+      "height": 754,
+      "total_pixels": 425256,
+      "basic_score": 0.8649870618331552,
+      "file_name": "modern_street_style_fashion_woman_city_walk_outfit.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "This image is perfectly relevant to the search query 'lifestyle fashion street style modern' and ideal for 'Lifestyle fashion content for a blog section.' It features excellent clarity, professional composition, and a contemporary aesthetic. There are no watermarks, making it suitable for immediate use.",
+      "file_name": "modern_street_style_fashion_woman_city_walk_outfit.jpg",
+      "caption": "A stylish woman walks confidently on a city sidewalk, showcasing modern street style fashion. She is dressed in a long grey overcoat, a beige knitted sweater, and a matching beige mini skirt. Her ensemble is completed with white ankle socks, classic black-and-white Adidas Samba sneakers, and a beige baseball cap with a New York Yankees logo. She accessorizes with a structured brown handbag, a chunky gold chain necklace, and small hoop earrings. In her hands, she holds a white coffee cup and a folded newspaper, embodying a chic and effortless urban lifestyle. The background features light-colored stone architecture and steps, typical of a metropolitan setting.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Lifestyle fashion content for blog section",
+    "image_info": {
+      "url": "https://images.squarespace-cdn.com/content/v1/607cc34ebab4b20ba47a3b97/040dd35e-f5c4-4ecb-93cf-f986934fb43c/street-style-inspiration-the-ultimate-guide-to-effortless-urban-fashion.png",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 383320,
+      "width": 563,
+      "height": 729,
+      "total_pixels": 410427,
+      "basic_score": 0.8665570825628608,
+      "file_name": "woman-beige-trench-coat-street-style-coffee-city.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 93.0,
+      "explanation": "This image perfectly aligns with the search query 'lifestyle fashion street style modern' and is ideal for 'Lifestyle fashion content for blog section'. It features a stylish individual in a contemporary outfit on a city street, embodying modern street style. The clarity is excellent, and there are no watermarks. The composition, lighting, and aesthetic are highly professional and appealing.",
+      "file_name": "woman-beige-trench-coat-street-style-coffee-city.jpg",
+      "caption": "A woman showcases modern street style fashion, captured mid-stride on a bustling city street. She wears a chic beige trench coat over a white shirt and a dark miniskirt, paired with white socks and classic white sneakers. Her accessories include a beige New York Yankees baseball cap and a black shoulder bag, and she carries a disposable coffee cup, adding to the urban lifestyle aesthetic. The background features classic city architecture, cars, and pedestrians, emphasizing the street style vibe.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Lifestyle fashion content for blog section",
+    "image_info": {
+      "url": "https://assets.vogue.in/photos/61e63fa311e0ec1bb5d18ac4/2:3/w_2560%2Cc_limit/VO0222_street-style.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 188494,
+      "width": 682,
+      "height": 1023,
+      "total_pixels": 697686,
+      "basic_score": 0.8960545748897766,
+      "file_name": "modern_street_style_fashion_urban_lifestyle_collage.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 93.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is highly relevant to the search query, perfectly embodying modern street style and lifestyle fashion. It features diverse, contemporary outfits against an urban backdrop, making it ideal for a fashion blog. Clarity is excellent, with sharp details and vibrant colors. There are no watermarks. The composite nature is well-executed, creating a dynamic and inspiring visual for fashion content.",
+      "file_name": "modern_street_style_fashion_urban_lifestyle_collage.jpg",
+      "caption": "A vibrant street style collage featuring diverse individuals showcasing modern fashion trends against an urban European backdrop. Outfits include a striking pink blazer and orange pants, a green plaid skirt paired with a black cardigan, wide-leg denim jeans with a unique patterned jacket, and a colorful tie-dye hoodie with a white lace skirt, all highlighting contemporary lifestyle fashion.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stylish hero image featuring a fashion blogger or model for website header",
+    "image_info": {
+      "url": "https://teranicouture.com/wp-content/uploads/Hero-Image.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 533828,
+      "width": 1067,
+      "height": 1600,
+      "total_pixels": 1707200,
+      "basic_score": 0.8105632692973785,
+      "file_name": "elegant-teal-off-shoulder-gown-model-rock-wall-fashion-hero-image.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is highly relevant, featuring an elegantly dressed model in a modern style, perfectly suited for a hero image or website header. The clarity is excellent, and there are no watermarks. The composition, lighting, and aesthetic quality are superb, conveying a sophisticated and stylish feel.",
+      "file_name": "elegant-teal-off-shoulder-gown-model-rock-wall-fashion-hero-image.jpg",
+      "caption": "A stunning full-length shot of a woman modeling an elegant, off-the-shoulder teal metallic gown with a ruffled side detail, against a textured, natural rock wall background. She wears striking green and white dangle earrings, embodying modern sophistication and style.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stylish hero image featuring a fashion blogger or model for website header",
+    "image_info": {
+      "url": "https://uicreative.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2019/10/24033318/hero-header-women-blogger-web.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 57743,
+      "width": 1140,
+      "height": 760,
+      "total_pixels": 866400,
+      "basic_score": 0.9223195736252707,
+      "file_name": "elegant_modern_fashion_blogger_hero_image_website_header.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features a stylish woman, likely a fashion blogger or model, within a modern and elegant website hero section. The design is clean, professional, and visually appealing. The image is crisp, clear, and free of watermarks.",
+      "file_name": "elegant_modern_fashion_blogger_hero_image_website_header.jpg",
+      "caption": "A modern and elegant website hero image featuring a stylish woman in a brown coat and scarf, leaning against a pillar. The design incorporates abstract yellow shapes, clean typography, and a compelling quote about fashion, ideal for a fashion blog or e-commerce header.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stylish hero image featuring a fashion blogger or model for website header",
+    "image_info": {
+      "url": "https://www.classicspecs.com/closerlook/wp-content/uploads/2024/04/Untitled-design-36.png",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 275510,
+      "width": 1640,
+      "height": 924,
+      "total_pixels": 1515360,
+      "basic_score": 0.8875438541633691,
+      "file_name": "modern_fashion_blogger_hero_image_triptych.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is highly relevant to the search query and prompt, featuring three distinct yet complementary modern fashion styles worn by women who appear to be fashion bloggers or models. The clarity is excellent, and there are no watermarks. The triptych composition makes it suitable as a dynamic hero image for a website header.",
+      "file_name": "modern_fashion_blogger_hero_image_triptych.jpg",
+      "caption": "A striking triptych displaying three elegantly styled women in modern fashion, perfect for a website hero image or fashion blog header. The left panel shows a woman in a dramatic red ruffled mini-dress with puffed sleeves and black sunglasses. The center features a woman in an oversized white blazer, a gold sequined top, white trousers, and a unique spherical gold handbag. The right panel captures a woman in a black studded slip dress, a long black coat, and white rectangular sunglasses, all showcasing sophisticated street style in urban settings.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stylish hero image featuring a fashion blogger or model for website header",
+    "image_info": {
+      "url": "https://www.stitchfix.com/men/blog/wp-content/uploads/2025/04/037_MAR_M_SPRING-BUSINESS-CASUAL_post-00-hero-819x1024.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 177221,
+      "width": 819,
+      "height": 1024,
+      "total_pixels": 838656,
+      "basic_score": 0.913602653961134,
+      "file_name": "modern_elegant_male_fashion_blogger_hero_image.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 97.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is highly relevant to the search query, featuring a stylish man in modern, elegant attire, perfectly suited as a 'hero image' for a fashion blogger. The clarity is excellent, with sharp focus and good lighting, and there are no watermarks. The composition is professional, and the overall aesthetic is clean and modern, making it ideal for a website header.",
+      "file_name": "modern_elegant_male_fashion_blogger_hero_image.jpg",
+      "caption": "A stylish and elegant male fashion blogger poses confidently in a modern, casual-chic outfit, featuring a light green button-up shirt, a cream-colored blazer, dark navy slim-fit trousers, and light sneakers. He stands outdoors against a backdrop of concrete architecture, with one hand casually in his pocket, looking directly at the camera. This full-body shot is ideal for a hero image or website header.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stylish hero image featuring a fashion blogger or model for website header",
+    "image_info": {
+      "url": "https://gracefulstory.com/wp-content/uploads/2024/09/wsi-imageoptim-collectedbykatja_4334-630x945-1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 69311,
+      "width": 630,
+      "height": 945,
+      "total_pixels": 595350,
+      "basic_score": 0.8672868713856342,
+      "file_name": "elegant_fashion_blogger_modern_style_camel_blazer_hero_image.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is perfectly relevant to the search query, featuring an elegant fashion blogger in a modern, stylish outfit suitable for a hero image. It exhibits excellent clarity, professional composition, and harmonious styling, with no watermarks visible.",
+      "file_name": "elegant_fashion_blogger_modern_style_camel_blazer_hero_image.jpg",
+      "caption": "A stylish fashion blogger stands elegantly against a historic stone building, showcasing a sophisticated modern outfit. She wears a camel-colored blazer, a leopard print high-neck top, high-waisted brown trousers, and nude pointed-toe heels. A wide, embellished belt cinches her waist, and she carries a chic light grey structured handbag, exuding a confident and fashionable aesthetic perfect for a website header.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fashion photography for blog content",
+    "image_info": {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/mark-clennon-esq100120quietluxury001-1606238005.jpg?resize=980:*",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 175433,
+      "width": 980,
+      "height": 1289,
+      "total_pixels": 1263220,
+      "basic_score": 0.8971864527100308,
+      "file_name": "stylish_mens_fashion_camel_coat_striped_pants.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 95.0,
+      "overall_score": 93.0,
+      "explanation": "The image is highly relevant to fashion outfit photography, showcasing a luxurious and modern style suitable for blog content. The clarity is excellent, with sharp focus on the model and clothing. There are no watermarks, though film borders are present which contribute to the aesthetic rather than detracting. The composition, lighting, and overall professional quality are outstanding.",
+      "file_name": "stylish_mens_fashion_camel_coat_striped_pants.jpg",
+      "caption": "A stylish young man stands leaning against a concrete wall, showcasing a sophisticated urban fashion outfit. He wears a long camel-colored overcoat, a textured cream sweater, and grey pinstriped trousers paired with white sneakers. The setting features a raw concrete wall and a barbed wire fence in the background, adding an edgy, modern aesthetic to the high-quality fashion photography.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fashion photography for blog content",
+    "image_info": {
+      "url": "https://i.pinimg.com/736x/f5/1e/ec/f51eecf3854c9e88368ae2c748d7bbae.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 85502,
+      "width": 736,
+      "height": 1027,
+      "total_pixels": 755872,
+      "basic_score": 0.8955130741960966,
+      "file_name": "elegant-black-dress-eiffel-tower-paris-fashion-luxury-photography.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches the search query and prompt. It's a high-quality fashion photograph featuring a luxurious outfit and style, set in an iconic location. The clarity is excellent, and there are no watermarks, making it ideal for blog content.",
+      "file_name": "elegant-black-dress-eiffel-tower-paris-fashion-luxury-photography.jpg",
+      "caption": "A stylish woman in a floor-length black turtleneck dress with a subtle train elegantly poses against an ornate bridge railing in Paris. The iconic Eiffel Tower stands majestically in the soft, golden-hour light of the background, creating a scene of sophisticated fashion and luxury.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fashion photography for blog content",
+    "image_info": {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/model-wears-black-sunglasses-dark-red-oversized-jacket-dark-news-photo-1730130386.jpg?crop=0.99991xw:1xh;center,top&resize=980:*",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 169467,
+      "width": 980,
+      "height": 1470,
+      "total_pixels": 1440600,
+      "basic_score": 0.8556969227456738,
+      "file_name": "stylish_woman_maroon_brown_outfit_street_style_luxury_fashion_photography.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is highly relevant to 'fashion outfit photography luxury style' and 'High-quality fashion photography for blog content'. It features a stylish individual in a well-composed shot, showcasing a chic outfit. The clarity is excellent, with sharp details and good lighting. There are no watermarks. The overall professional quality and aesthetic make it ideal for fashion blog content.",
+      "file_name": "stylish_woman_maroon_brown_outfit_street_style_luxury_fashion_photography.jpg",
+      "caption": "A stylish woman with dark skin and sleek back hair, wearing a maroon bomber jacket over a brown button-up shirt, paired with brown wide-leg trousers and glossy red loafers, walks confidently on a city street. She accessorizes with small oval sunglasses and carries a dark smartphone in one hand and a red shoulder bag with a gold chain strap. The background features a blurred black car and lush green trees, creating a chic street style fashion photograph.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fashion photography for blog content",
+    "image_info": {
+      "url": "https://i.pinimg.com/736x/6d/65/39/6d653943093ac129cee8e0be01832f8c.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 70513,
+      "width": 581,
+      "height": 846,
+      "total_pixels": 491526,
+      "basic_score": 0.8461464002424435,
+      "file_name": "male_model_luxury_fashion_velvet_jacket_turtleneck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is highly relevant to the search query 'fashion outfit photography luxury style' and the prompt for 'high-quality fashion photography for blog content'. It features a well-styled model in a luxurious setting with excellent clarity, composition, and professional lighting. There are no watermarks. The overall quality is exceptional for its intended use.",
+      "file_name": "male_model_luxury_fashion_velvet_jacket_turtleneck.jpg",
+      "caption": "A dapper male model, exuding luxury and sophistication, sits poised in an ornate gold and black armchair. He is impeccably dressed in a dark blue velvet blazer, a grey turtleneck, and dark brown trousers, complemented by black loafers. The setting features classic white paneled walls and a polished black and white checkered floor, enhancing the opulent ambiance. The model holds a lit cigarette, adding a touch of classic, confident style to this high-quality fashion editorial.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
